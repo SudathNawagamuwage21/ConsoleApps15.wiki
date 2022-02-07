@@ -6,7 +6,7 @@
 I enrolled at Buckinghamshire New University as a Computing and Web development undergraduate program because I would like to learn and excelling at new technologies.I would like to develop my technical skill such as a development language such as Java, JavaScript, C#, Python, HTML, CSS and mastering more software programs.
 
 ## CO453 Lesson : {MON 13:00 Derek}
-1. [App01: Distance Converter]()   
+1. [App01: Distance Converter](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/_new)   
 2. [App02: BMI Calculator]()   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
