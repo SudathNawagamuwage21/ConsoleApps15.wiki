@@ -1,4 +1,3 @@
-# App02: Body Mass Index Calculator
 ## Description
 Your BMI, or Body Mass Index, is a measure of your weight compared to your height. Accurate assessments of obesity are important, as being overweight or obese significantly increases your risk of a variety of medical conditions including type 2 diabetes, heart disease and cancer.
 
