@@ -7,7 +7,7 @@ I enrolled at Buckinghamshire New University as a Computing and Web development 
 
 ## CO453 Lesson : {MON 13:00 Derek}
 1. [App01: Distance Converter](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App01:-Distance-Converter)   
-2. [App02: BMI Calculator](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App02:-Body-Mass-Index-Calculator)   
+2. [App02: BMI Calculator](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
 5. [App05: RPS Game]()
