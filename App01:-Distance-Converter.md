@@ -57,17 +57,16 @@ Only one of the the following features is required to achieve an outstanding app
 
 ### Screen Shot 2 for entering an invalid distance. 
 #### Entering an invalid distance
-![Enter Invalid](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidDistance..png)
+![Invalid Distance](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidDistance..png)
 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
-and the system display a sensible error message and prompts the user again.
-### Screen Shot 3
-Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+### Screen Shot 3 for entering an invalid choice of distance unit.
+#### Entering an invalid distance
+![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidChoice.png)
 
+### Screen Shot 4 foroutstanding features 
+#### Distance Converter
 ## Feature Testing
+#### Distance Converter
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
