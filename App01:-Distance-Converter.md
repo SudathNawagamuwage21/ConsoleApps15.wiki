@@ -57,19 +57,19 @@ Only one of the the following features is required to achieve an outstanding app
 
 ### Screen Shot 2 for entering an invalid distance. 
 #### Entering an invalid distance
-![Invalid Distance](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidDistance..png)
+![Invalid Distance](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidDistance..png)
 
 ### Screen Shot 3 for entering an invalid choice of distance unit.
 #### Entering an invalid distance
-![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidDistance..png)
+![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidChoice.png)
 
 ### Screen Shot 4 for outstanding features 
 #### Distance Converter
-![Outstanding Fetures](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/WebDistanceCoverter.png)
+![Outstanding Fetures](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/WebDistanceCoverter.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/WebDistanceCoverter.png)
+![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/DistanceConverterTeting.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
