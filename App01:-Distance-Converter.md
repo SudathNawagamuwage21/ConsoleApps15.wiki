@@ -38,10 +38,10 @@ Only one of the the following features is required to achieve an outstanding app
 ### Activity Diagram
 ![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/Activity%20Diagram.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/UML_Class%20Diagram.png)
 
 ## Required Screen Shots
-### Screen Shot 1 
+### Screen Shot 1 to 6
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
