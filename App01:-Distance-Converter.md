@@ -46,6 +46,10 @@ Only one of the the following features is required to achieve an outstanding app
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
 
+**Terminal Window Text File Tests 1 to 6**
+
+[Terminal Window Text File](https://github.com/BNU-CO452/bluej-apps21-SudathNawagamuwage21/blob/master/app214-stock-intellij/tests/Tests%201%20to%206.txt)   
+
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ### Screen Shot 2 
 Entering an invalid distance. 
