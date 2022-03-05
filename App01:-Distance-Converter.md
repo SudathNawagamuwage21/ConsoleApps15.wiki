@@ -68,13 +68,8 @@ Only one of the the following features is required to achieve an outstanding app
 ![Outstanding Fetures](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/WebDistanceCoverter.png)
 
 ## Feature Testing
-#### Distance Converter
 ### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
+![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/DistanceConverterTeting.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
