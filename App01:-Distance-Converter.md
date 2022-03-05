@@ -42,9 +42,13 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 to 6
-One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
-
+ Feet To Miles
+![Feet To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMiles.png)
+![Miles To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToFeet.png)
+![Feet To Metres](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMetres.png)
+![Metres To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToFeet.png)
+![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToMiles.png)
+![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToMetres.png)
 **Terminal Window Text File Tests 1 to 6**
 
 [Terminal Window Text File](https://github.com/BNU-CO452/bluej-apps21-SudathNawagamuwage21/blob/master/app214-stock-intellij/tests/Tests%201%20to%206.txt)   
