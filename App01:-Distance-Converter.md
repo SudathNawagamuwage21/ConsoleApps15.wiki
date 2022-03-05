@@ -54,13 +54,11 @@ Only one of the the following features is required to achieve an outstanding app
 ![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToMiles.png)
 #### Miles To Meters
 ![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToMetres.png)
-**Terminal Window Text File Tests 1 to 6**
 
-[Terminal Window Text File](https://github.com/BNU-CO452/bluej-apps21-SudathNawagamuwage21/blob/master/app214-stock-intellij/tests/Tests%201%20to%206.txt)   
+### Screen Shot 2 for entering an invalid distance. 
+#### Entering an invalid distance
+![Enter Invalid](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidDistance..png)
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-### Screen Shot 2 
-Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
