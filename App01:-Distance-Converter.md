@@ -43,17 +43,17 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 ### Screen Shot 1 to 6
 #### Feet To Miles
-![Feet To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMiles.png)
+![Feet To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/FeetToMiles.png)
 #### Miles To Feet
-![Miles To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToFeet.png)
-#### Feet To Miles
-![Feet To Metres](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMetres.png)
+![Miles To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/MilesToFeet.png)
+#### Feet To Metres
+![Feet To Metres](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/FeetToMetres.png)
 #### Metres To Feet
-![Metres To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToFeet.png)
+![Metres To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/MetresToFeet.png)
 #### Metres To Miles
-![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToMiles.png)
+![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/MetresToMiles.png)
 #### Miles To Meters
-![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToMetres.png)
+![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/MilesToMetres.png)
 
 ### Screen Shot 2 for entering an invalid distance. 
 #### Entering an invalid distance
@@ -61,7 +61,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ### Screen Shot 3 for entering an invalid choice of distance unit.
 #### Entering an invalid distance
-![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/EnteringInvalidChoice.png)
+![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidDistance..png)
 
 ### Screen Shot 4 for outstanding features 
 #### Distance Converter
@@ -69,7 +69,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/DistanceConverterTeting.png)
+![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/WebDistanceCoverter.png)
 
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
