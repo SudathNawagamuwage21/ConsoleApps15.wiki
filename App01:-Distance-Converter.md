@@ -36,9 +36,9 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/Activity%20Diagram.png)
+![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Diagram/App01/Activity%20Diagram.png)
 ### Class Diagram
-![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/UML_Class%20Diagram.png)
+![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Diagram/App01/UML_Class%20Diagram.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 to 6
