@@ -44,15 +44,15 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 to 6
 #### Feet To Miles
 ![Feet To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMiles.png)
-#### Feet To Miles
+#### Miles To Feet
 ![Miles To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToFeet.png)
 #### Feet To Miles
 ![Feet To Metres](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMetres.png)
-#### Feet To Miles
+#### Metres To Feet
 ![Metres To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToFeet.png)
-
+#### Metres To Miles
 ![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToMiles.png)
-
+#### Miles To Meters
 ![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToMetres.png)
 **Terminal Window Text File Tests 1 to 6**
 
