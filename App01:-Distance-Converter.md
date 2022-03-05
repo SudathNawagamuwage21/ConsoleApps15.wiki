@@ -57,11 +57,11 @@ Only one of the the following features is required to achieve an outstanding app
 
 ### Screen Shot 2 for entering an invalid distance. 
 #### Entering an invalid distance
-![Invalid Distance](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidChoice.png)
+![Invalid Distance](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidDistance..png)
 
 ### Screen Shot 3 for entering an invalid choice of distance unit.
-#### Entering an invalid distance
-![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidDistance..png)
+#### Entering an invalid Choice
+![Invalid Choice ](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App01/EnteringInvalidChoice.png)
 
 ### Screen Shot 4 for outstanding features 
 #### Distance Converter
