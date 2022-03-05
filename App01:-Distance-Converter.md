@@ -68,12 +68,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560  | Correct Result |
+| 02 | Feet to Miles | feet = 5280 | 1 | 1 | Correct Result |
+| 03 | Miles to Metres | metres = 200 | 321868 | 321868 | Correct Result |
+| 04 | Metres to Miles | metres = 500 | 0.3106 | 0.3106 | Correct Result |
+| 05 | Metres to Feet | metres = 100 | 328.084 | 328.084 | Correct Result |
+| 06 | Feet to Metres | feet = 50 | 15.2399 | 15.2399 | Correct Result |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
