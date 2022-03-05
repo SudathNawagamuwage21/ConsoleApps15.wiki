@@ -42,12 +42,17 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## Required Screen Shots
 ### Screen Shot 1 to 6
- Feet To Miles
+#### Feet To Miles
 ![Feet To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMiles.png)
+
 ![Miles To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToFeet.png)
+
 ![Feet To Metres](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/FeetToMetres.png)
+
 ![Metres To Feet](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToFeet.png)
+
 ![Metres To Miles](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MetresToMiles.png)
+
 ![Miles To Meters](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/MilesToMetres.png)
 **Terminal Window Text File Tests 1 to 6**
 
