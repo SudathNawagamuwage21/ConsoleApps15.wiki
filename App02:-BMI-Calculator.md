@@ -41,12 +41,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 11. A Mobile Phone App version of the calculator or
 12. Adding adjustments for BAME, and Children
 
-## Design
-### UML Activity Diagram
-*The student should add an activity diagram here summarising the program activities*
-### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
-## Testing
+## UML Design
+### Activity Diagram
+![Activity Diagram]()
+### Class Diagram
+![Class Diagrm]()
+
+## Required Screen Shots
+### Screen Shot 1 to 6
+#### Main Menu
+![Main Menu]()
+#### Under Weight
+![Under Weight]()
+#### Normal Range
+![Normal Range]()
+#### Over Weight
+![Over Weight]()
+#### Obese Level 1
+![Obese Level 1]()
+#### Obese Level 11
+![Obese Level 11]()
+#### Obese Level 111
+![Obese Level 111]()
+
+## Feature Testing
+### Unit Testing (50% of Testing)
+![Unit Testing]()
+
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
