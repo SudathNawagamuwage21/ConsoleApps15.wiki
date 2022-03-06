@@ -68,7 +68,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
-![Unit Testing]()
+![Unit Testing](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Unit_testing.png)
 
 ### Web Screen Shots 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI.png" width="800" />    
@@ -76,17 +76,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI_Result1.png" width=400" />     
     
 ### BMI Chart Used
-
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-
-### Black Box **OR** Unit Tests 
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
