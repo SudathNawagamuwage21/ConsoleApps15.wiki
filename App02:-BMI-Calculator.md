@@ -42,27 +42,29 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 12. Adding adjustments for BAME, and Children
 
 ## UML Design
+### Activity Diagram Main Menu
+![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App02/Main_Actvity.png)
 ### Activity Diagram
-![Activity Diagram]()
+![Activity Diagram](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App02/Activity_Diagram.png)
 ### Class Diagram
-![Class Diagrm]()
+![Class Diagrm](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App02/App02_classes_Diagrams.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 to 6
 #### Main Menu
-![Main Menu]()
+![Main Menu](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Main_Menu.png)
 #### Imperial Under Weight
-![Under Weight]()
+![Under Weight](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Imperial_Under_Weight.png)
 #### Imperial Normal Range
-![Normal Range]()
+![Normal Range](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Imperial_Normal_Range.png)
 #### Imperial Over Weight
-![Over Weight]()
+![Over Weight](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Imperial_Over_Weight.png)
 #### Matric Obese Level 1
-![Obese Level 1]()
+![Obese Level 1](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Matric_Obese_1.png)
 #### Matric Obese Level 11
-![Obese Level 11]()
+![Obese Level 11](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Matric_Obese_11.png)
 #### Matric Obese Level 111
-![Obese Level 111]()
+![Obese Level 111](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/Matric_Obese_111.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
