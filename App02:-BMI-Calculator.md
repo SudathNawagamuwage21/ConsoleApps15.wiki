@@ -80,8 +80,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Now menu have “Quit” option to exit the system.
+2. User interface still need an improvement.
+3. Web interface provided the graphical user interface.
+4. The system provides the user to have many options to calculate the BMI.
+5. Need to have a more user details (Name, age, gender).
