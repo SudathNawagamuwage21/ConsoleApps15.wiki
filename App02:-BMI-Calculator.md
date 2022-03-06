@@ -71,13 +71,13 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Unit Testing]()
 
 ### Web Screen Shots 
-![Web Screen](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI.png)
+![Web Screen]()
 ![Web Screen](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI_Result.png)
 ![Web Screen](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI_Result1.png)
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img src="https://https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI.png" width="400" />    
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI_Result.png" width=400" />    
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI_Result1.png" width=400" />     
     
 ### BMI Chart Used
 
