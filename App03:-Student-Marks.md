@@ -40,6 +40,22 @@ The first version of this application will allow a tutor to enter a single mark 
 #### Student Grades Menu  
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Student%20Grade%20menu.png" width="400" />    
 
+#### Input Marks  
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Input%20Marks.png" width="400" /> 
+
+#### Output Marks  
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Output%20Marks.png" width="400" /> 
+
+#### Output Stats 
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Output_stats.png" width="400" /> 
+
+#### Output Grade Profile
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Grade%20Profile.png" width="400" />
+
+#### Exit the Menu
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/exit.png" width="400" />
+
+
 ### Web Screen Shots 
 
 ### Results of Unit Testing
