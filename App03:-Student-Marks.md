@@ -44,7 +44,7 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Input%20Marks.png" width="400" /> 
 
 #### Output Marks  
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Output%20Marks.png" width="400" /> 
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Output%20Marks.png" width="800" /> 
 
 #### Output Stats 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Output_stats.png" width="400" /> 
