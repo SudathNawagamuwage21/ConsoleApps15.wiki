@@ -25,13 +25,13 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Student Grade Use Case Diagram
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App03/Use%20Case%20Diagram.png" width="700" />  
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App03/Use%20Case%20Diagram.png" width="800" />  
   
 ### UML: Student Grade Class Diagram 
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App03/Student_Grades_Class.png" width="700" />    
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App03/Student_Grades_Class.png" width="800" />    
 
 ## Testing
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Unit_testing.png" width="700" />  
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Unit_testing.png" width="800" />  
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
