@@ -34,7 +34,8 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Unit_testing.png" width="800" />  
 
 ### Console Screen Shot
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Main%20menu.png" width="400" />   
+#### Main Menu 
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Main%20menu.png" width="400" hight="300"/>   
 
 ### Web Screen Shots 
 
