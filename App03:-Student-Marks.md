@@ -35,7 +35,10 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ### Console Screen Shot
 #### Main Menu 
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Main%20menu.png" width="400" hight="300"/>   
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Main%20menu.png" width="400"/>   
+
+#### Student Grades Menu  
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Student%20Grade%20menu.png" width="400" />    
 
 ### Web Screen Shots 
 
