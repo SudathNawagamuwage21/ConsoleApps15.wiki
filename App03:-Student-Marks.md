@@ -24,10 +24,10 @@ The first version of this application will allow a tutor to enter a single mark 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 ## Design
-### UML: Use Case Diagram
-*to be inserted by the student*
+### UML: Student Grade Use Case Diagram
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App03/Use%20Case%20Diagram.png" width="800" />    
 ### UML: Class Diagram 
-*to be inserted by the student*
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI.png" width="800" />    
 ## Testing
 
 ### Console Screen Shot
