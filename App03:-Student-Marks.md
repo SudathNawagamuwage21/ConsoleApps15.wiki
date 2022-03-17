@@ -34,11 +34,8 @@ The first version of this application will allow a tutor to enter a single mark 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Unit_testing.png" width="800" />  
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
-### Web Screen Shots 
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App02/App02_Web_MBI.png" width="800" />    
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+### Web Screen Shots 
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
