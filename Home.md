@@ -9,5 +9,5 @@ I enrolled at Buckinghamshire New University as a Computing and Web development 
 1. [App01: Distance Converter](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App02:-BMI-Calculator)   
 3. [App03: Student Marks](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App03:-Student-Marks)   
-4. [App04: Social Network]()
+4. [App04: Social Network](https://github.com/SudathNawagamuwage21/ConsoleApps15/wiki/App04-Social-Network)
 5. [App05: RPS Game]()
