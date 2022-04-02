@@ -28,8 +28,7 @@ The user can:-
 ## Design
 ## Design
 ### UML: Social Network Class Diagram
-<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/Class%20Diagram.png" width="800" />  
-  
+![](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/Class%20Diagram.png)
 ### UML: Social Network Use Case Diagram
 ![](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/UserCase%20Diagram.png)
 
