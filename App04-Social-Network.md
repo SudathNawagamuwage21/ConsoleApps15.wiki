@@ -31,8 +31,8 @@ The user can:-
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/Class%20Diagram.png" width="800" />  
   
 ### UML: Social Network Use Case Diagram
+![](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/UserCase%20Diagram.png)
 
-(https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/UserCase%20Diagram.png)
 ### Console Screen Shot
 #### Main Menu 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App03/Main%20menu.png" width="400"/>   
