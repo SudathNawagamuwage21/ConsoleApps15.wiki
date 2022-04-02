@@ -52,9 +52,9 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The System only allowed one message and photo post at the time.
+2. The System only able to see image name not actual picture.
+3. No graphical user interface.
+4. The system not able to add picture comment.
+5. User need to know post ID to find the post.
 
