@@ -33,12 +33,13 @@ The user can:-
 ![](https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/App04/UserCase%20Diagram.png)
 
 ### Console Screen Shot
-![]<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Massage.png" width="400"/>   
-
-![]<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Photo.png" width="400"/>   
-
-![]<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Removing.png" width="400"/>   
-
+![Post The Massage]
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Massage.png" width="400"/>   
+![Post The Massage]
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Photo.png" width="400"/>   
+![Post The Massage]
+<img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Removing.png" width="400"/>   
+![Post The Massage]
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20by%20Author.png" width="400"/> 
 
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20to%20comment.png" width="400"/> 
