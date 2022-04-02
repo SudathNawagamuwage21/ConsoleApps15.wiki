@@ -34,7 +34,6 @@ The user can:-
 
 ### Console Screen Shot
 #### Main Menu 
-![Post Massage]
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Massage.png" width="400"/>   
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Massage.png" width="400"/>   
 <img src="https://github.com/SudathNawagamuwage21/ConsoleApps15/blob/master/Images/App04/Post%20Massage.png" width="400"/>   
